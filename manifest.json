@@ -1,0 +1,10 @@
+{
+  "id": "projects-board",
+  "name": "Projects Board",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Kanban and roadmap views powered by a local SQLite database.",
+  "author": "Jabez Dailey",
+  "authorUrl": "https://jabezdailey.com",
+  "isDesktopOnly": true
+}
